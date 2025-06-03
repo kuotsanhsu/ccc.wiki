@@ -41,7 +41,7 @@ Have an event-based/reactive/concurrent programming mindset but don't be dogmati
 - More fundamentally, most things cannot be made *embarrassingly parallel*. Thus, look out for Amdahl's law.
 - Also, whenever you see mutexes/semaphores, you must be reminded of the sequential nature of things. In this case, contention is bound to happen. Can you guarantee that there are no deadlocks, starvation, race conditions, overfilled buffers, nor cache stampeding? Do you know [lockless algorithms](https://lwn.net/Articles/844224/), TLA+, queueing theory, and exponential backoff? Can you perform
 real-time scheduling analysis?
-- When it comes to reactive, I don't mean the React web framework. Instead, read the HTML standard on [event loops and queue tasks](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops) so that you can do it properly yourself.
+- When it comes to reactive, I don't mean the React web framework. Instead, read the HTML standard on [event loops and queue tasks](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops) so that you can do it properly yourself. Even [TCL's event loop](https://wiki.tcl-lang.org/page/Tcl+event+loop) is a better idea than React.
 - Still Erlang/BEAM/OTP
 - Hardware description languages (HDL): SystemVerilog, VHDL
 - coroutine
