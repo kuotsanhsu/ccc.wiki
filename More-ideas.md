@@ -80,9 +80,9 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
     - gsplit-dwarf
         - [DWARF Extensions for Separate Debug Information Files](https://gcc.gnu.org/wiki/DebugFission)
         - clang not emitting debug information with gsplit-dwarf option without -g option [55418](https://github.com/llvm/llvm-project/issues/55418)
+         - [how to use strip in conjunction with split-dwarf?](https://stackoverflow.com/questions/69368754/how-to-use-strip-in-conjunction-with-split-dwarf)
     - guix
-        - [Separate Debug Info](https://guix.gnu.org/manual/en/html_node/Separate-Debug-Info.html)
-    - [how to use strip in conjunction with split-dwarf?](https://stackoverflow.com/questions/69368754/how-to-use-strip-in-conjunction-with-split-dwarf)
+        - [separate Debug Info](https://guix.gnu.org/manual/en/html_node/Separate-Debug-Info.html)
     - https://news.ycombinator.com/item?id=36848532
         >  I build everything with debugging symbols (albeit in a separate debuginfo downloadable), and debug messages can be turned on at any time.
 - valgrind and sanitizers
