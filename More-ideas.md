@@ -73,7 +73,7 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
 - Customize unwinding (libunwind)?
     - ASK HN clickhouse comment for lightweight and precise stacktraces.
     - Can we resume execution after a `utf8_getc` failure is propagated through `json_parse`?
-    - Poor men's coroutine? Can we even debug coroutines.
+    - Poor men's coroutine? Can we even debug coroutines?
 - separate debug info
     - faster link time and better program distribution story
     - gdb: https://sourceware.org/gdb/current/onlinedocs/gdb.html/Separate-Debug-Files.html
