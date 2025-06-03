@@ -38,11 +38,13 @@ Have an object-oriented programming mindset but don't be dogmatic about it.
 
 Have an event-based/reactive/concurrent programming mindset but don't be dogmatic about it.
 - Quite often, you will find that strictly sequential code have better performance because asynchrony requires noticeable runtime overhead (more noticeable than GC pauses?), and asynchrony almost always implies cache invalidation which goes against data-oriented programming.
+- More fundamentally, most things cannot be made *embarrassingly parallel*. Thus, look out for Amdahl's law.
 - When it comes to reactive, I don't mean the React web framework. Instead, read the HTML standard on [event loops and queue tasks](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops) so that you can do it properly yourself.
 - Still Erlang/BEAM/OTP
 - Hardware description languages (HDL): SystemVerilog, VHDL
 - coroutine
 - io_uring (safety considerations?). The real performance gain is from significantly reduced number of syscalls and fewer data copies. The async pattern in the user space logic will basically be the same as for epoll.
+- Frank Thomson Leighton, *Introduction to Parallel Algorithms and Architectures: Arrays, Trees, Hypercubes*
 
 ## Tracing
 
