@@ -71,7 +71,7 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
 - Make `assert` debugger friendly.
     - Systematically replace `assert` with `__builtin_trap` or `__builtin_unreachable`?
 - Allow asserts to clean up like in catch-finally/RAII and continue program execution, i.e. don't abort on assertion failure otherwise we'll have to build many small test programs.
-    - Next step: use linker scripts to piece test programs into on big binary? Can we do better than `target_link_libraries(GTest::gtest_main)`?
+    - Next step: use linker scripts to piece test programs into one big binary? Can we do better than `target_link_libraries(GTest::gtest_main)`?
 - coredumps: post-mortem debugging
     - [Remote Post-mortem coredump analysis without having exact debug symbols for shared system libraries](https://stackoverflow.com/q/4329986/16371358)
     - unwind descriptors
