@@ -117,7 +117,7 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
     - mimalloc seems to be very good: used by slang (a systemverilog parser) and Lean4
     - jemalloc, tcmalloc, etc.
 - testing C using other languages
-    - direct include headers in C++
+    - Directly include headers in C++.
     - Python binding: CPython or PyPy-cffi
     - TCL binding: similar to sqlite
     - Rust?
