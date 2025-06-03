@@ -10,7 +10,7 @@ Don't fool yourself with decoupling/separation-of-concerns when things are essen
 
 Strongly favor *structured programming*.
 - The concept of structured programming is rarely relevant these days, as assembly language is probably the only unstructured programming language that programmers know of nowadays.
-- Don't write assembly *on first try*. Of course, as an optimization done *mature*, assembly is very feasible: [GMP](https://gmplib.org/manual/Assembly-Coding).
+- Don't write assembly *on first try*. Of course, as an optimization done *maturely*, assembly is very feasible: [GMP](https://gmplib.org/manual/Assembly-Coding).
 - C/C++/Fortran still has the `goto` keyword. Fortran even supports computed-goto; pedantically speaking, GCC allows C code to use [labels as values](https://gcc.gnu.org/onlinedocs/gcc/Labels-as-Values.html). In C proper, there also exists `setjump`/`longjump`; GCC further supports [nonlocal gotos](https://gcc.gnu.org/onlinedocs/gcc/Nonlocal-Gotos.html). Use them as last resorts. However, I can think of 2 cases in C that still shows the usefulness of `goto`.
     1. Breaking from a nested inner loop to an outer loop.
     2. Imitating RAII by placing destructor logic (freeing memory, closing a file descriptor, releasing a lock) at the end of a function, give it a label, and goto the label.
@@ -63,7 +63,7 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
 
 ## Debugging
 
-- Make `assert` debugger friendly, i.e. .
+- Make `assert` debugger friendly.
     - Systematically replace `assert` with `__builtin_trap` or `__builtin_unreachable`?
 - Allow asserts to clean up like in catch-finally/RAII and continue program execution, i.e. don't abort on assertion failure otherwise we'll have to build many small test programs.
     - Next step: use linker scripts to piece test programs into on big binary? Can we do better than `target_link_libraries(GTest::gtest_main)`?
