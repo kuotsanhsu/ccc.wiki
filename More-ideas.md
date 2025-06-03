@@ -50,7 +50,7 @@ real-time scheduling analysis?
 
 ## Tracing
 
-Do precise tracing and attach a tracer when required instead of plain-text free-form logging. Only do text-based logging as a last resort. An good example would be the [Linux Tracing Technologies](https://docs.kernel.org/trace/index.html).
+Do precise tracing and attach a tracer when required instead of plain-text free-form logging. Only do text-based logging as a last resort. A good example is the [Linux Tracing Technologies](https://docs.kernel.org/trace/index.html).
 
 Apply rigorous statistical methods to actively combat cognitive biases and get to the actual truth if there is such a thing. At the very least, we should be aware of Simpson's paradox and the like.
 
