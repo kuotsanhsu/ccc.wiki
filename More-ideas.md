@@ -1,6 +1,6 @@
 ## Design patterns
 
-For coding style, follow Linus's many practical considerations for C. These don't apply for C/Rust/Lean4, so try to write the most commonly read code in C.
+For coding style, follow Linus's many practical considerations for C. These don't apply to C++/Rust/Lean4, so try to write the most commonly read code in C.
 - 80 columns for C code.
 - Indent with tab and use a tabsize of 8.
 
