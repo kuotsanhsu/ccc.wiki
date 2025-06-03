@@ -36,12 +36,13 @@ Have an object-oriented programming mindset but don't be dogmatic about it.
 - Avoid shallow ecapsulation: Java getter/setter via Lombok. In C++, `std::pair` has public fields; you don't see `getFirst()` nor `getSecond()` defined in `std::pair`.
 - Avoid inheritance (unless absolutely beneficial): [Circle is not an ellipse](https://isocpp.org/wiki/faq/proper-inheritance#circle-ellipse). The only place in the C++ standard library (STL) that you will ever see inheritance is `<iostream>`. There is absolutely no need to be so religious as Java that you don't even get free functions; why on Earth do I have to define a static method of a single-use class to get a free function?
 
-Have an event-based/reactive programming mindset.
-- I don't mean the React web framework. Instead, read the HTML standard on [event loops and queue tasks](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops) so that you can do it properly yourself.
+Have an event-based/reactive/concurrent programming mindset but don't be dogmatic about it.
+- Quite often, you will find that strictly sequential code have better performance because asynchrony requires noticeable runtime overhead (more noticeable than GC pauses?), and asynchrony almost always implies cache invalidation which goes against data-oriented programming.
+- When it comes to reactive, I don't mean the React web framework. Instead, read the HTML standard on [event loops and queue tasks](https://html.spec.whatwg.org/multipage/webappapis.html#event-loops) so that you can do it properly yourself.
 - Still Erlang/BEAM/OTP
 - Hardware description languages (HDL): SystemVerilog, VHDL
 - coroutine
-- io_uring (safety considerations?)
+- io_uring (safety considerations?). The real performance gain is from significantly reduced number of syscalls and fewer data copies. The async pattern in the user space logic will basically be the same as for epoll.
 
 ## Tracing
 
@@ -124,7 +125,7 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
 - fuzzing
 - property based testing
 - formal methods
-    - Coq
+    - Rocq/Coq
         - Software Foundations, Volume 5: [Verifiable C](https://softwarefoundations.cis.upenn.edu/vc-current/toc.html)
         - Software Foundations, Volume 4: [QuickChick: Property-Based Testing in Coq](https://softwarefoundations.cis.upenn.edu/qc-current/toc.html)
     - Lean4
@@ -134,6 +135,8 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
     - Why3, Z3
     - Frama-C
     - Linear logic, Prolog
+    - TLA+
+    - Ada/SPARK
 
 ## Projects to study
 
