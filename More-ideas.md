@@ -16,7 +16,7 @@ Strongly favor *structured programming*.
     2. Imitating RAII by placing destructor logic (freeing memory, closing a file descriptor, releasing a lock) at the end of a function, give it a label, and goto the label.
 - Don't attempt Duff's device for no good reason. An exception could possibly be made for [*Coroutines in C*](https://www.chiark.greenend.org.uk/~sgtatham/coroutines.html) by Simon Tatham.
 
-Align manual memory management patterns as closely as in Rust and garbage collected languages.
+Align manual memory management patterns as closely as to Rust and garbage collected languages.
 - Linear logic analysis. Rust uses affine logic under-the-hood which can be improved.
 - Use arenas/bumpalloc as a first step. Given enough time, learn the patterns used by JVM, D, and Go.
 - [Counting Immutable Beans: Reference Counting Optimized for Purely Functional Programming](https://arxiv.org/abs/1908.05647)
