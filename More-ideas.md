@@ -126,6 +126,8 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
     - Python binding: CPython or PyPy-cffi
     - TCL binding: similar to sqlite
     - Rust?
+- build with [wasm-sdk](https://github.com/WebAssembly/wasi-sdk)
+    - Refactoring code to work also in a self-hosted/semi-hosted will definitely improve design, eliminate allocations, and eliminate syscalls.
 - fuzzing
 - property based testing
 - formal methods
