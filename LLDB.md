@@ -20,11 +20,31 @@ According to my experience, 3 classes of languages have the best debugging exper
 - [LLDB Custom Commands](https://gist.github.com/brennanMKE/88ec8d07ddb148456bb3619e2e494cdd)
     - [facebook/chisel](https://github.com/facebook/chisel)
 
-## [Data Formatters](https://lldb.llvm.org/resources/dataformatters.html)
+## [Variable Formatting](https://lldb.llvm.org/use/variable.html)
+
+### [Data Formatters](https://lldb.llvm.org/resources/dataformatters.html)
+
+### [Formatter Bytecode](https://lldb.llvm.org/resources/formatterbytecode.html)
+> To use custom data formatters, developers need to edit the global `~/.lldbinit` file to make sure they are found and loaded. In addition to this rather manual workflow, developers or library authors can ship ship data formatters with their code in a format that allows LLDB automatically find them and run them securely.
 
 ## [Python Scripting](https://lldb.llvm.org/use/python.html)
 
 ## [Scripting Bridge API](https://lldb.llvm.org/resources/sbapi.html)
+
+## [On Demand Symbols](https://lldb.llvm.org/use/ondemand.html)
+
+Load only necessary debug symbols on demand.
+
+> This feature works by selectively enabling debug information for modules that the user focuses on. It is designed to be enabled and work without the user having to set any other settings and will try and determine when to enable debug info access from the modules automatically.
+
+> Since most users set breakpoints by file and line, this is an easy way for people to inform the debugger that they want focus on this module.
+
+## [Symbolication](https://lldb.llvm.org/use/symbolication.html)
+
+> LLDB can be used to symbolicate your crash logs and can often provide more information than other symbolication programs:
+>
+> 1. Inlined functions
+> 2. Variables that are in scope for an address, along with their locations
 
 ## References
 
@@ -54,6 +74,15 @@ According to my experience, 3 classes of languages have the best debugging exper
         - Bil Lewis, [Debugging Backwards in Time (2003)](http://www.cs.kent.edu/~farrell/mc08/lectures/progs/pthreads/Lewis-Berg/odb/AADEBUG_Mar_03.pdf)
         - [Pernosco](https://pernos.co/)
         - [WhiteBox](https://whitebox.systems/)
+- https://github.com/vadimcn/codelldb/wiki/Custom-Data-Formatters
+    - launch.json: `lldb.launch.initCommands`
+    - python: `__lldb_init_module(debugger, internal_dict)`
+- [Source Level Debugging with LLVM](https://llvm.org/docs/SourceLevelDebugging.html)
+    - LLVM codeview for Windows [PDB](https://llvm.org/docs/PDB/index.html)
+        - `llvm-readobj --codeview foo.obj`
+        - `clang -g -gcodeview -S -emit-llvm foo.cpp`
+- [How to Update Debug Info: A Guide for LLVM Pass Authors](https://llvm.org/docs/HowToUpdateDebugInfo.html)
+- [Libraries for Linux Tracepoints and user_events](https://github.com/microsoft/LinuxTracepoints)
 
 ## Ideas
 
