@@ -1,5 +1,3 @@
-# C++ Features
-
 ## Unicode
 
 - https://en.cppreference.com/w/cpp/io/vprint_unicode.html
