@@ -5,11 +5,11 @@ First and foremost, this article is an exploration of using the debugger for vis
 According to my experience, 3 classes of languages have the best debugging experience:
 1. Languages that get compiled to native code: C, C++, D, Ada, Rust, Zig
     - The CPU and OS kernel is your debugger; CPU might as well be short for the "C processing unit". Arguably the best debugging support.
-2. Well-defined interpreted languages: Java, Python, JavaScript, Julia?
+2. Well-defined interpreted languages: Java, Python, JavaScript, (Julia?)
     - Java: Intellij stop-the-world debugger.
     - Python: pdb with post-mortem debugging.
     - JavaScript: browsers and VSCode built-in.
-    - Julia: never used it, but LLVM-JIT might be very interesting.
+    - Julia: never used it, but LLVM-JIT seems very interesting.
 3. (Almost-purely) functional programming languages: Erlang/BEAM
     - Erlang/BEAM: the whole runtime is designed with debugging in mind.
 
