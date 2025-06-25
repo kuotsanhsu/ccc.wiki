@@ -121,3 +121,17 @@ Target 0: (test_unicode) stopped.
     - https://news.ycombinator.com/item?id=36608212
         > IMHO, the printf-style API is superior to the stream based API, because it can be adapted into a logging API that defers string formatting or delegates it to another thread.
     - [patching LLVM's libunwind](https://news.ycombinator.com/item?id=36578642)
+
+## Function definitions in headers and weak linkage
+
+- The Linux kernel header [`ip.h`](https://github.com/torvalds/linux/blob/master/include/linux/ip.h) defines `static inline` functions.
+- Wikipedia, [Weak symbol](https://en.wikipedia.org/wiki/Weak_symbol)
+    - clang, [`weak` and `extern_weak`](https://clang.llvm.org/docs/AttributeReference.html#weak)
+    - MaskRay, [Weak symbol](https://maskray.me/blog/2021-04-25-weak-symbol)
+    - StackOverflow, [Does LLVM/Clang support the 'weak' attribute for weak linking?](https://stackoverflow.com/questions/32879801/does-llvm-clang-support-the-weak-attribute-for-weak-linking)
+- clang, [LTO Visibility](https://clang.llvm.org/docs/LTOVisibility.html)
+- gcc, [Why is the new C++ visibility support so useful?](https://gcc.gnu.org/wiki/Visibility)
+
+## Array size in C
+
+- [`counted_by`, `counted_by_or_null`, `sized_by`, `sized_by_or_null`](https://clang.llvm.org/docs/AttributeReference.html#counted-by-counted-by-or-null-sized-by-sized-by-or-null)
