@@ -129,13 +129,13 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
     - TCL binding: similar to sqlite
     - Rust?
 - build with [wasm-sdk](https://github.com/WebAssembly/wasi-sdk)
-    - Refactoring code to work also in a self-hosted/semi-hosted will definitely improve design, eliminate allocations, and eliminate syscalls.
+    - Refactoring code to work also in a self-hosted/semi-hosted environment will definitely improve design, eliminate allocations, and eliminate syscalls.
 - fuzzing
 - property based testing
+    - Software Foundations, Volume 4: [QuickChick: Property-Based Testing in Coq](https://softwarefoundations.cis.upenn.edu/qc-current/toc.html)
 - formal methods
     - Rocq/Coq
         - Software Foundations, Volume 5: [Verifiable C](https://softwarefoundations.cis.upenn.edu/vc-current/toc.html)
-        - Software Foundations, Volume 4: [QuickChick: Property-Based Testing in Coq](https://softwarefoundations.cis.upenn.edu/qc-current/toc.html)
     - Lean4
         - Modelling
         - FFI
