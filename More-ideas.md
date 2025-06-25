@@ -146,17 +146,17 @@ Apply rigorous statistical methods to actively combat cognitive biases and get t
 
 ## Projects to study
 
-- Linux kernel
-- git
+- [doctest](https://github.com/doctest/doctest)
+- Lean4
+- sqlite
 - LLVM
 - GCC
 - GNU binutils
 - glibc
+- Linux kernel
+- git
 - redis
-- sqlite
 - postgres
-- [doctest](https://github.com/doctest/doctest)
-- Lean4
 - CompCert
 - sel4
 - typescript-go
