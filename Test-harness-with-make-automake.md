@@ -1,0 +1,5 @@
+- Automake, [Scripts-based Testsuites](https://www.gnu.org/savannah-checkouts/gnu/automake/manual/html_node/Scripts_002dbased-Testsuites.html)
+- Automake, [Parallel Test Harness](https://www.gnu.org/savannah-checkouts/gnu/automake/manual/html_node/Parallel-Test-Harness.html)
+- Automake, [Test Anything Protocol (TAP)](https://www.gnu.org/savannah-checkouts/gnu/automake/manual/html_node/Introduction-to-TAP.html)
+- LLVM, [test-suite Makefile Guide (deprecated)](https://llvm.org/docs/TestSuiteMakefileGuide.html)
+- Automake, [Parallel Build Trees (a.k.a. VPATH Builds)](https://www.gnu.org/software/automake/manual/html_node/VPATH-Builds.html)
