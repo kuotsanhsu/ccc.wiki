@@ -83,6 +83,8 @@ Load only necessary debug symbols on demand.
         - `clang -g -gcodeview -S -emit-llvm foo.cpp`
 - [How to Update Debug Info: A Guide for LLVM Pass Authors](https://llvm.org/docs/HowToUpdateDebugInfo.html)
 - [Libraries for Linux Tracepoints and user_events](https://github.com/microsoft/LinuxTracepoints)
+- [DPDK trace](https://doc.dpdk.org/guides-25.03/prog_guide/trace_lib.html)
+    - [Common trace format (CTF)](https://diamon.org/ctf/)
 
 ## Ideas
 
