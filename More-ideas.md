@@ -1,10 +1,12 @@
-## Design patterns
+## Coding style and readability
 
 For coding style, follow Linus's many practical considerations for C. These don't apply to C++/Rust/Lean4, so try to write the most commonly read code in C.
 - 80 columns for C code.
 - Indent with tab and use a tabsize of 8.
 
 The real test of code readability is whether you can work out the implications of the code just by reading it in plain text as dumped directly into the terminal with `cat`; not camel-case/whatever-case nor syntax highlighting nor OOP rituals. The Spring framework is the antithesis to readability. Dynamically-typed languages are also unfavorable in this sense.
+
+## Design patterns
 
 Don't fool yourself with decoupling/separation-of-concerns when things are essentially tightly coupled. Two entangled particles separated by a light year are still coupled. Their separation merely conceals their entanglement. What is essential cannot be cheaply overcome. As if coming up with the name *dark matter* resolves gravitional effects unaccountable by general relativity.
 
