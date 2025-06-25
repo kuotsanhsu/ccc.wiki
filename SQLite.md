@@ -67,3 +67,96 @@ Applications can choose to store dates and times in any of these formats and fre
 [Efficiently checking if a TEXT column exclusively contains integers or floating point numbers (as strings)](https://sqlite.org/forum/info/6952c2332c166396)
 
 ## [SQLite Foreign Key Support](https://www.sqlite.org/foreignkeys.html)
+
+## Example: bibliography
+
+```sql
+/*
+- https://dx.doi.org
+
+https://www.doi.org/doi-handbook/HTML/case-insensitivity.html
+> DOI names are case insensitive, using ASCII case folding for comparison of text. (Case insensitivity for DOI names applies only to ASCII characters. DOI names which differ in the case of non-ASCII Unicode characters may be different identifiers.) 10.123/ABC is identical to 10.123/AbC. All DOI names are converted to upper case upon registration, which is a common practice for making any kind of service case insensitive. The same is true with resolution. If a DOI name were registered as 10.123/ABC, then 10.123/abc will resolve it and an attempt to register 10.123/AbC would be rejected with the error message that this DOI name already existed.
+
+*/
+
+CREATE TABLE reference(
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    time_added INTEGER AS (unixepoch()) STORED
+    PRIMARY KEY (doi_prefix, doi_suffix)
+) STRICT;
+
+INSERT INTO reference values('10.1017', 'CBO9781107590120');
+-- Runtime error: non-deterministic use of unixepoch() in a generated column
+
+
+
+CREATE TABLE work(
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    time_added TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (doi_prefix, doi_suffix)
+) STRICT;
+
+INSERT INTO reference VALUES('10.1017', 'CBO9781107590120');
+-- Parse error: table reference has 3 columns but 2 values were supplied
+
+INSERT INTO reference(doi_prefix, doi_suffix) VALUES('10.1017', 'CBO9781107590120');
+-- Good
+
+
+/*********
+ * FINAL *
+ *********/
+
+
+CREATE TABLE author(
+    name TEXT PRIMARY KEY,
+) STRICT;
+
+CREATE TABLE work(
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    kind TEXT, -- book, journal, etc.
+    time_added TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (doi_prefix, doi_suffix)
+) STRICT;
+
+CREATE TABLE author_work(
+    author_name TEXT REFERENCES author,
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    FOREIGN KEY(doi_prefix, doi_suffix) REFERENCES work
+) STRICT;
+
+CREATE TABLE book(
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    isbn13 TEXT CHECK (length(isbn13) = 13 AND rtrim(isbn,'0123456789') = ''),
+    title TEXT,
+    subtitle TEXT,
+    volume INTEGER CHECK (volumn >= 1), -- NOT NULL ?
+    edition INTEGER CHECK (edition >= 1), -- NOT NULL ?
+    year INTEGER CHECK (year <> 0), -- NOT NULL ?
+    PRIMARY KEY(doi_prefix, doi_suffix),
+    FOREIGN KEY(doi_prefix, doi_suffix) REFERENCES work
+) STRICT;
+
+CREATE TABLE series(
+    name TEXT PRIMARY KEY,
+    publisher TEXT,
+) STRICT;
+
+CREATE TABLE book_series(
+    doi_prefix TEXT,
+    doi_suffix TEXT,
+    series_name TEXT REFERENCES series,
+    issue INTEGER CHECK (issue >= 1), -- NOT NULL ?
+    FOREIGN KEY(doi_prefix, doi_suffix) REFERENCES book
+) STRICT;
+
+INSERT INTO author(name) VALUES(
+    'David Williams',
+    'Leonard Christopher Gordon Rogers',
+);
+```
