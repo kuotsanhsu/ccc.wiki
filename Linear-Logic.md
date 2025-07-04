@@ -1,0 +1,7 @@
+- CMU, [15-816 Linear Logic](https://www.cs.cmu.edu/~fp/courses/15816-s98/lolli.html)
+- Ian Hacking, 1976, Logic of Statistical Inference
+- Paperpile, 2018, [Tragic deaths in science: Paul Kammerer - the cold case of science fraud](https://paperpile.com/blog/paul-kammerer/)
+- Paperpile, 2021, [Elena Ceausescu: Greatest Scientist Ever — except she was a fraud](https://paperpile.com/blog/elena-ceausescu-scientist-fraud/)
+- Paperpile, 2018, [Tragic deaths in science: Kurt Gödel - looking over the edge of reason](https://paperpile.com/blog/kurt-goedel/)
+- Paperpile, 2018, [Tragic deaths in science: Ludwig Boltzmann — a mind in disorder](https://paperpile.com/blog/ludwig-boltzmann/)
+-
