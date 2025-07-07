@@ -35,3 +35,5 @@ Making TempleOS a multi-user system (banalization of TempleOS):
 - If everything is JIT-compiled, we won't need to maintain ABI for packages.
 - Systemd unit files specify which programs to be validated at boot.
 - Other language runtimes like the JVM are validated and loaded afterwards. These language runtimes establishes the validation of foreign function interfaces (FFI) above anything else. A refinement of this technique could make "extern functions" in Lean4 completely safe.
+
+See also *Foundational Proof-Carrying Code* by Andrew W. Appel at Princeton University.
