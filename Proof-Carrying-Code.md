@@ -37,3 +37,5 @@ Making TempleOS a multi-user system (banalization of TempleOS):
 - Other language runtimes like the JVM are validated and loaded afterwards. These language runtimes establishes the validation of foreign function interfaces (FFI) above anything else. A refinement of this technique could make "extern functions" in Lean4 completely safe.
 
 See also *Foundational Proof-Carrying Code* by Andrew W. Appel at Princeton University.
+
+Closely related is the concept of typed assembly languages (TAL).
