@@ -23,7 +23,7 @@ Proof-carrying code (PCC) was first outlined by George C. Necula at CMU in a pap
     - The PAPER talked about using LF0 instead of full LF for similar reasons.
     - The first proof that a program carries would be that its full validation takes reasonable time. The kernel will cap proof validation time as its most fundamental security policy.
 
-Making TempleOS a multi-user system:
+Making TempleOS a multi-user system (banalization of TempleOS):
 - The bootloader is a "JIT C compiler" that enforces "pre-validated signed source code" policy.
 - The bootloader JIT-compile the pre-validated signed kernel source code.
 - The kernel is a microkernel that performs real-time proof validation.
