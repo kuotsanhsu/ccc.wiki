@@ -76,3 +76,69 @@ Special interest:
 Critical to humanity but too reliable and unpopular that becomes maintenance-only:
 - Ada
 - COBOL and other mainframe stuff
+
+## GNU
+
+- util-linux
+- [Online manuals for GNU packages](https://www.gnu.org/manual/manual.html) organized by projects.
+
+- gzip, tar
+- emacs, nano, readline
+- mailman, mailutils
+- plotutils
+- ncurses, termcap, termutils (tput)
+- inetutils (hostname, ifconfig, ping, whois), wget
+- gettext (LC_*, LANG)
+- [Parsing program arguments](https://www.gnu.org/software/libc/manual/html_node/Parsing-Program-Arguments.html)
+    - [getopt](https://www.gnu.org/software/libc/manual/html_node/Getopt.html)
+    - [argp_parse](https://www.gnu.org/software/libc/manual/html_node/Argp.html)
+    - gengetopt
+    - gnulib
+- gnatsweb
+- diffutils: diff sdiff patch cmp diff3
+- bc gsl gmp mpc mpfr pria R
+- libtasn1, radius
+- bash
+- binutils: bfd gas grpof grpofng ld
+- bison
+- coreutils
+    - cat tac nl od base32 base64 basenc
+    - fmt pr fold
+    - head tail split csplit
+    - wc sum cksum md5sum b2sum sha1sum sha224sum sha256sum sha384sum sha512sum
+    - sort shuf uniq comm ptx tsort
+    - cut paste join
+    - tr expand unexpand
+    - ls dir vdir dircolors
+    - cp dd install mv rm shred
+    - link ln mkdir mkfifo mknod readlink rmdir unlink
+    - chown chgrp chmod touch
+    - df du stat sync truncate
+    - echo printf yes
+    - false true test expr
+    - tee
+    - basename dirname pathchk mktemp realpath
+    - pwd stty printenv tty
+    - id logname whoami groups users who pinky
+    - date arch nproc uname hostname hostid uptime
+    - chcon runcon
+    - chroot env nice nohup stdbuf timeout
+    - kill
+    - sleep
+    - factor numfmt seq
+- DejaGnu
+- ddd gdb
+- glibc
+- GCC: cpp cppinternals gcc gccint gfc-internals gfortran libgomp libiberty libstdc++
+- libjit libtool
+- gnutls gsasl gss-api
+- fdisk 
+- grub
+- sysutils: passwd chsh
+- time which
+- less
+- screen
+- grep gawk ed sed
+- groff
+- m4 make
+- findutils
