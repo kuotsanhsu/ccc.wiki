@@ -5,4 +5,4 @@ It's impossible not to depend on the system. NixOS is a good concept but the dep
 3. For even greater portability, use CMake.
 4. For maximal portability, use Bazel or Buck2.
 
-One can probably skip everything in between and go from GNU make straight to Buck2? With portability comes extreme complexity; can you translate *War and Peace*, which was written in Russian and French, into English as a Chinese speaker?
+One can probably skip everything in between and go from GNU make straight to Buck2? With great portability comes great complexity; can you translate *War and Peace*, which was written in Russian and French, into English as a Chinese speaker?
