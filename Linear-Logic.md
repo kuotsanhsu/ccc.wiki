@@ -4,4 +4,3 @@
 - Paperpile, 2021, [Elena Ceausescu: Greatest Scientist Ever — except she was a fraud](https://paperpile.com/blog/elena-ceausescu-scientist-fraud/)
 - Paperpile, 2018, [Tragic deaths in science: Kurt Gödel - looking over the edge of reason](https://paperpile.com/blog/kurt-goedel/)
 - Paperpile, 2018, [Tragic deaths in science: Ludwig Boltzmann — a mind in disorder](https://paperpile.com/blog/ludwig-boltzmann/)
--
