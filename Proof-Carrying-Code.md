@@ -6,7 +6,7 @@ Proof-carrying code (PCC) was first outlined by George C. Necula at CMU in a pap
 - Does this open up new possibilities of DRM and software licensing?
 - The PAPER used Floyd-style verification condition generator for first-order predicate logic.
 - The code producer (user binary) does the hardwork of providing a proof, the code consumer (the kernel) does the potentially much easier work of validating the proof just once.
-- The sole job of the kernel is to guard the program counter (PC) from going to bad places. The most basic guarantee that a binary must provide is that it doesn't mess with the kernel's validation process, i.e. one cannot use another process an attack vector, that is, all processes already in memory assist the kernel with enforcing the security policy. This way, everything can live in the same physical memory space in harmony.
+- The sole job of the kernel is to guard the program counter (PC) from going to bad places. The most basic guarantee that a binary must provide is that it doesn't mess with the kernel's validation process, i.e. one cannot use another process as an attack vector, that is, all processes already in memory assist the kernel with enforcing the security policy. This way, everything can live in the same physical memory space in harmony.
 - The chain of trust is established from boot.
     - The CPU firmware/BIOS establishes the security policy for initializing devices (CPU/RAM) and loading the bootloader.
     - The bootloader establishes an even stricter security policy for loading a kernel.
