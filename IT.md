@@ -21,6 +21,7 @@
 Questions:
 - Does [HAProxy TLS termination](https://www.haproxy.com/blog/haproxy-ssl-termination) obsolete Nginx?
     - [The State of SSL Stacks](https://www.haproxy.com/blog/state-of-ssl-stacks): OpenSSL vs AWS-LC
+    - [Intel QuickAssist Technology OpenSSL engine](https://github.com/intel/QAT_Engine)
 - Does PostgreSQL obselete message queues?
 - What control plane to use? Ansible, Salt, Kubernetes, or OpenStack?
 
